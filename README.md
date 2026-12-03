@@ -29,14 +29,7 @@ I'm a **Software Craftsman** with a focus on architecture and developer experien
 
 ## Speicherstadt
 
-Business software for small businesses, born from real customer projects, running on your own server with Docker. All apps on **[speicherstadt.org](https://speicherstadt.org/)**.
-
-- 🧾 **[Haben](https://github.com/Speicherstadt/haben)** ([website](https://haben.app/)) `Beta`: bookkeeping from e-invoice to ELSTER: receipts, bank reconciliation, EÜR or balance sheet, tax returns. GoBD-compliant, with DATEV export
-- 🗃️ **[Belegt](https://github.com/Speicherstadt/belegt)** ([website](https://belegt.store/) · [demo](https://belegt.store/demo/)) `Beta`: audit-proof document archive with GoBD mode: e-mails, e-invoices, scans with OCR. Immutable until the end of the retention period
-- 📬 **[Kontext](https://github.com/Speicherstadt/kontext)** ([website](https://kontext.email/) · [demo](https://kontext.email/demo/)) `Beta`: mail, calendar, contacts, tasks and team chat, with video calls and Fritzbox telephony. The alternative to Google Workspace and Microsoft 365
-- 📝 **[Schreibzeug](https://github.com/Speicherstadt/schreibzeug)** ([website](https://schreibzeug.app/) · [demo](https://schreibzeug.app/demo/)) `Beta`: Word, Excel, PowerPoint and PDF edited together in real time, in the browser or as a desktop app. Files stay .docx, .xlsx and .pptx
-- ⏱️ **[Soll](https://github.com/Speicherstadt/soll)** ([website](https://soll.work/) · [demo](https://soll.work/demo/)) `In development`: time tracking and shift planning for small businesses: clock in from the web, phone or tablet, checks against the German Working Hours Act, DATEV payroll export
-- 🔐 **[Kennwort](https://github.com/Speicherstadt/kennwort)** ([website](https://kennwort.app/) · [demo](https://kennwort.app/demo/)) `In development`: end-to-end encrypted password manager for teams, with post-quantum protection, browser extension, Android app and CLI
+Self-hosted business software for small businesses (bookkeeping, document archive, mail, office, time tracking and more), born from real customer projects. All apps on **[speicherstadt.org](https://speicherstadt.org/)** · [GitHub](https://github.com/Speicherstadt).
 
 ## More things I built because I needed them
 
