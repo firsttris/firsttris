@@ -64,7 +64,7 @@ Self-hosted business software for small businesses (bookkeeping, document archiv
 <details>
 <summary><b>Desktop Apps</b></summary>
 
-- 🍷 **[laufzeit](https://github.com/firsttris/laufzeit)**: the agentic game launcher for Linux (formerly prefixr)
+- 🍷 **[laufzeit](https://github.com/firsttris/laufzeit)**: the agentic game launcher for Linux
 - 🖥️ **[fernsicht](https://github.com/firsttris/fernsicht)**: low-latency remote desktop and game streaming for Linux
 - 🔑 **[keybund](https://github.com/firsttris/keybund)**: SSH key manager for Linux and macOS
 - 🎙️ **[pd200x-control](https://github.com/firsttris/pd200x-control)**: Linux app for the Maono PD200X and PD200XS microphone
